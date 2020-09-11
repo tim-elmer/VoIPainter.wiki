@@ -1,6 +1,6 @@
 # VoIPainter
 ## Initial Settings
-VoIPainter will save these settings, so you only need to do this once (or when you upgrade). These settings are visible from the main window:
+VoIPainter will save these settings, so you only need to do this once (unless you are managing multiple phones). These settings are visible from the main window:
 * Phone IP - The IP of the phone you want to change the wallpaper on. This can typically be acquired from the phone's settings menu under "Phone Information", "Status", or similar. It should be in the form `0.0.0.0`.
 * Username - The username for your account in CUCM, likely the same as your domain username.
 
